@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane fx:id="layerFar" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.MenuController">
+   
+   <children>
+      <ImageView fitHeight="637.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@backgrjpg.png" />
+         </image>
+      </ImageView>
+      <Pane fx:id="layerMid" layoutX="6.0" prefHeight="600.0" prefWidth="800.0">
+         <children>
+            <ImageView fitHeight="183.0" fitWidth="265.0" layoutX="535.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@download (1).png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="236.0" fitWidth="304.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@download (2).png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <Pane fx:id="layerNear" layoutX="60.0" layoutY="3.0" prefHeight="600.0" prefWidth="800.0">
+         <children>
+            <ImageView fitHeight="119.0" fitWidth="806.0" layoutX="-60.0" layoutY="193.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@download.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="126.0" fitWidth="171.0" layoutX="262.0" layoutY="309.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@download (3).png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <Label fx:id="startLabel" alignment="CENTER" layoutX="302.0" layoutY="439.0" prefHeight="33.0" prefWidth="181.0" text="PRESS SPACE TO START" textAlignment="CENTER" textFill="#fffffff2">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+   </children>
+</Pane>
